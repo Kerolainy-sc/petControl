@@ -83,6 +83,27 @@ int lerInt(void) {
     fgets(buf, sizeof(buf), stdin);
     return atoi(buf);
 }
+// loginnnn
+
+int logar(void) {
+    char usuario[50];
+    char senha[50];
+
+    printf("\n===== TELA DE LOGIN - PETFRIEND =====\n");
+    printf("Usuario: ");
+    lerTexto(usuario, sizeof(usuario));
+
+    printf("Senha: ");
+    lerTexto(senha, sizeof(senha));
+
+    if (strcmp(usuario, "admin") == 0 && strcmp(senha, "20076") == 0) {
+        printf("\nLogin bem-sucedido! Bem-vindo, %s.\n", usuario);
+        return 1;
+    }
+
+    printf("\nUsuario ou senha incorretos.\n");
+    return 0;
+}
 
 void cadastrarTutor(void) {
     Tutor novo;
@@ -184,7 +205,23 @@ void mostrarServicos();
 
 int main(void) {
     int opcao;
+    int tentativas = 0;
+    int autenticado = 0;
 
+    // LOGIN: e a primeira coisa que roda, ate 3 tentativas
+    while (tentativas < 3 && !autenticado) {
+        autenticado = logar();
+        if (!autenticado) {
+            tentativas++;
+        }
+    }
+
+    if (!autenticado) {
+        printf("Numero maximo de tentativas excedido. Encerrando.\n");
+        return 1;
+    }
+
+    // MENU: so chega aqui depois de logar
     do {
         printf("\n===== PETFRIEND =====\n");
         printf("1 - Cadastrar tutor\n");
