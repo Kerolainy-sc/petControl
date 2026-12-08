@@ -1,190 +1,96 @@
-# 🍒 Hello Cherry Pet
+<div align="center">
 
-### Sistema de gerenciamento para Pet Shop e Clínica Veterinária
+  <!-- ANIMAÇÃO DE ONDAS NO FUNDO DO TÍTULO -->
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:49313D,45:E94B78,100:F7A8C4&text=Hello%20Cherry%20Pet&fontColor=FFF0F5&fontSize=52&fontAlignY=38&animation=fadeIn&desc=Sistema%20de%20Gerenciamento%20para%20Pet%20Shop%20%26%20Cl%C3%ADnica%20Veterin%C3%A1ria&descAlignY=60&descSize=15" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Linguagem-C-BDF2D4?style=for-the-badge&logo=c&logoColor=49313D" />
-  <img src="https://img.shields.io/badge/Compilador-GCC-E94B78?style=for-the-badge&logo=gnu&logoColor=ffffff" />
-  <img src="https://img.shields.io/badge/Projeto-Acadêmico-F7A8C4?style=for-the-badge" />
-</p>
+  <br />
 
-<p align="center">
+  <!-- TÍTULO COM ANIMAÇÃO DE DIGITAÇÃO -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3200&pause=1200&color=E94B78&center=true&vCenter=true&width=620&lines=Hello+Cherry+Pet;Cuidando+de+cada+detalhe" alt="Hello Cherry Pet Animated Title" />
+  </a>
+
+  <!-- TEXTO DIGITANDO SECUNDÁRIO -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=2800&pause=1000&color=49313D&center=true&vCenter=true&width=700&lines=%E2%9C%A6+Cuidando+dos+detalhes%2C+organizando+cada+atendimento.;%E2%9C%A6+Gest%C3%A3o+de+tutores%2C+animais+e+relat%C3%B3rios+em+linguagem+C.;%F0%9F%8C%B7+Projeto+acad%C3%AAmico+de+L%C3%B3gica+de+Programa%C3%A7%C3%A3o+%E2%80%A2+UCB." alt="Typing SVG" />
+  </a>
+
+  <br /><br />
+
+  <!-- BADGES NA PALETA ROSÉ & CEREJA -->
+  <img src="https://img.shields.io/badge/Linguagem-C-F7A8C4?style=for-the-badge&logo=c&logoColor=49313D&labelColor=FFF0F5" />
+  <img src="https://img.shields.io/badge/Compilador-GCC-E94B78?style=for-the-badge&logo=gnu&logoColor=FFFFFF&labelColor=49313D" />
+  <img src="https://img.shields.io/badge/Projeto-Acad%C3%AAmico-F7A8C4?style=for-the-badge&labelColor=49313D" />
+  <img src="https://img.shields.io/badge/UCB-Eng.%20de%20Software-FFF0F5?style=for-the-badge&labelColor=49313D" />
+
+  <br /><br />
+
   <b>♡ Cuidando dos detalhes, organizando cada atendimento. ♡</b>
-</p>
 
----
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
 
 ## 🌷 Sobre o projeto
 
-O **Hello Cherry Pet** é um sistema de gerenciamento desenvolvido em linguagem C, com o objetivo de simular o funcionamento de um pet shop integrado a uma clínica veterinária.
+O **Hello Cherry Pet** é um sistema de gerenciamento desenvolvido em linguagem **C**, projetado para simular a rotina operacional de um pet shop integrado a uma clínica veterinária diretamente no terminal.
 
-O projeto foi desenvolvido como parte da avaliação final da disciplina de **Lógica de Programação em C**, da Universidade Católica de Brasília (UCB).
+Desenvolvido como avaliação final da disciplina de **Lógica de Programação em C** na **Universidade Católica de Brasília (UCB)**, o sistema estrutura o cadastro relacional de tutores e pets, controla o acesso via autenticação, automatiza o cálculo de serviços e consolida relatórios financeiros da sessão.
 
-A aplicação funciona diretamente no terminal e permite organizar informações de tutores e seus animais, consultar serviços disponíveis, registrar atendimentos e acompanhar os valores gerados durante uma sessão de utilização.
+> [!TIP]
+> **Destaques da arquitetura:** Mesmo rodando inteiramente em linha de comando (CLI), o sistema utiliza structs interligadas por chaves únicas (`codigoTutor` e `codigoAnimal`), validação de limites em tempo de execução e tratamento diferenciado de idade para filhotes e adultos.
 
-## 🍓 Objetivos do projeto
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
 
-- Desenvolver um sistema funcional utilizando a linguagem C.
-- Aplicar conceitos de lógica de programação.
-- Organizar o cadastro de tutores e animais.
-- Simular o gerenciamento de serviços veterinários.
-- Automatizar o cálculo dos valores dos atendimentos.
-- Gerar relatórios dos serviços realizados.
+## 🍒 Objetivos do projeto
+
+<div align="center">
+
+| Índice | Objetivo | Implementação no Sistema |
+| :---: | :--- | :--- |
+| `01` | **Linguagem C** | Construção de uma aplicação modular e funcional em C puro. |
+| `02` | **Lógica de programação** | Aplicação prática de estruturas de decisão, repetição e manipulação de memória. |
+| `03` | **Tutores e animais** | Cadastro relacional com geração automática de códigos sequenciais. |
+| `04` | **Serviços veterinários** | Simulação de atendimentos estéticos e clínicos com tabela de preços fixa. |
+| `05` | **Cálculo automático** | Processamento imediato de valores unitários, quantidades e subtotais. |
+| `06` | **Relatórios** | Consolidação financeira por animal e faturamento total da sessão. |
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:E94B78,100:FFF0F5" width="100%" />
 
 ## 🐾 Funcionalidades
 
-### 🎀 Gerenciamento de tutores
+<div align="center">
 
-- Cadastro de tutores.
-- Geração automática de códigos.
-- Consulta e listagem.
-- Alteração de informações.
+| Módulo | Recursos e ações disponíveis |
+| :--- | :--- |
+| **◈ Autenticação** | Tela de login inicial com validação de credenciais em até **3 tentativas** antes do encerramento. |
+| **🎀 Gerenciamento de tutores** | Cadastro com geração automática de códigos, consulta, listagem e alteração de nome e telefone. |
+| **🐾 Gerenciamento de animais** | Cadastro vinculado a tutores existentes, registro de nome, espécie, porte (*Pequeno*, *Médio*, *Grande*), idade (em meses para filhotes ou em anos) e código automático. |
+| **🫧 Catálogo de serviços** | Consulta rápida dos serviços disponíveis e visualização dos valores unitários. |
+| **🩷 Registro de atendimentos** | Seleção de animais cadastrados, escolha dos serviços realizados e cálculo automático do total. |
+| **✦ Relatórios** | Resumo dos atendimentos realizados na sessão, serviços agrupados por animal, subtotais e valor total arrecadado. |
 
-### 🐱 Gerenciamento de animais
+</div>
 
-- Cadastro vinculado a tutores existentes.
-- Registro de nome, espécie, raça e porte.
-- Registro da idade.
-- Geração automática de códigos.
-- Consulta e listagem.
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:FFF0F5,50:F7A8C4,100:FFF0F5" width="100%" />
 
-### 🫧 Catálogo de serviços
+## ✦ Fluxo de funcionamento
 
-- Consulta dos serviços disponíveis.
-- Visualização dos preços.
-
-### 🩷 Registro de atendimentos
-
-- Seleção de animais cadastrados.
-- Registro dos serviços realizados.
-- Cálculo automático do valor.
-
-### 🍒 Relatórios
-
-- Atendimentos realizados na sessão.
-- Serviços por animal.
-- Subtotais e valor total arrecadado.
-
-## 🎂 Catálogo de serviços e preços
-
-| Serviço | Valor |
-|:--|--:|
-| 🫧 Banho | R$ 35,00 |
-| ✂️ Tosa | R$ 45,00 |
-| 🩺 Consulta veterinária | R$ 80,00 |
-| 💉 Vacinação | R$ 60,00 |
-
-*Valores fictícios para simulação acadêmica.*
-
-## 💻 Tecnologias e conceitos utilizados
-
-| Tecnologia | Aplicação |
-|:--|:--|
-| C | Linguagem de programação |
-| GCC | Compilação |
-| Visual Studio Code | Ambiente de desenvolvimento |
-| Git e GitHub | Versionamento |
-
-**Conceitos aplicados:**
-
-- `typedef struct`
-- Vetores e strings.
-- Funções.
-- `if/else` e `switch`.
-- Laços `for` e `do...while`.
-- Bibliotecas `stdio.h` e `string.h`.
-
-## 🍰 Menu principal
-
-```text
-╔════════════════════════════════╗
-║       HELLO CHERRY PET         ║
-╠════════════════════════════════╣
-║  1 - Cadastrar tutor           ║
-║  2 - Cadastrar animal          ║
-║  3 - Listar cadastros           ║
-║  4 - Buscar tutor ou animal    ║
-║  5 - Registrar atendimento     ║
-║  6 - Alterar tutor             ║
-║  7 - Relatório                 ║
-║  8 - Ver serviços              ║
-║                                ║
-║  0 - Sair                      ║
-╚════════════════════════════════╝
-```
-
-## ⚙️ Regras de negócio
-
-1. Cada tutor recebe um código único.
-2. Cada animal recebe um código único.
-3. Um animal só pode ser cadastrado se seu tutor já existir.
-4. Um atendimento só pode ser realizado para um animal cadastrado.
-5. Os preços são definidos pelo catálogo.
-6. Os relatórios consideram os atendimentos da sessão atual.
-7. A capacidade máxima é de 10 tutores, 10 animais e 10 atendimentos por sessão.
-8. Informações inválidas recebem mensagens de orientação.
-
-## 🚀 Como executar o projeto
-
-### Pré-requisitos
-
-- GCC instalado.
-- Visual Studio Code ou outro editor.
-- Terminal ou prompt de comando.
-
-### 1. Clone o repositório
-
-```bash
-git clone https://github.com/SEU-USUARIO/SEU-REPOSITORIO.git
-```
-
-### 2. Acesse a pasta do código
-
-```bash
-cd petControl/projeto_petcontrol
-```
-
-### 3. Compile o programa
-
-```bash
-gcc petshop.c -o hello_cherry_pet
-```
-
-### 4. Execute o programa
-
-**Windows:**
-
-```bash
-.\hello_cherry_pet.exe
-```
-
-**Linux ou macOS:**
-
-```bash
-./hello_cherry_pet
-```
-
-## 📁 Estrutura do projeto
-
-```text
-hello-cherry-pet/
-│
-├── projeto_petcontrol/
-│   └── petshop.c
-│
-├── .gitignore
-│
-└── README.md
-```
-
-## 📖 Documentação complementar
-
-A documentação apresenta explicações sobre a implementação e o funcionamento do sistema.
-
-[🍓 Acessar documentação completa do projeto (PDF)](https://github.com/user-attachments/files/34291221/DocSPetFriend.pdf)
-
-## ⚠️ Limitações conhecidas
-
-- Os dados ficam armazenados somente na memória RAM durante a execução.
-- Os registros são perdidos ao fechar o programa.
-- A capacidade é limitada a
+```mermaid
+flowchart LR
+    A[🔐 Login\nAté 3 tentativas] -->|Sucesso| B[🍰 Menu Principal]
+    A -->|Falha| Z[❌ Encerramento]
+    B --> C[🎀 Cadastrar Tutor]
+    C --> D[🐾 Cadastrar Animal\nVínculo por ID]
+    D --> E[🩷 Registrar Atendimento\nCálculo Automático]
+    E --> F[✦ Gerar Relatório\nSubtotais & Total]
+    
+    style A fill:#49313D,stroke:#E94B78,color:#FFF0F5
+    style B fill:#E94B78,stroke:#49313D,color:#FFFFFF
+    style C fill:#FFF0F5,stroke:#E94B78,color:#49313D
+    style D fill:#FFF0F5,stroke:#E94B78,color:#49313D
+    style E fill:#FFF0F5,stroke:#E94B78,color:#49313D
+    style F fill:#F7A8C4,stroke:#49313D,color:#49313D
+    style Z fill:#49313D,stroke:#F7A8C4,color:#F7A8C4
